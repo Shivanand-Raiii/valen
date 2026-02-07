@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Rose Day ❤️</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+  scroll-behavior:smooth;
+}
+
+/* Background */
+body{
+  background:url('newwwww.jpeg') center/cover fixed;
+  color:white;
+  overflow-x:hidden;
+}
+
+/* Pink Overlay */
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  background:rgba(255,0,80,0.18);
+  z-index:-1;
+}
+
+section{
+  padding:80px 20px;
+  text-align:center;
+}
+
+h1{
+  font-family:'Great Vibes',cursive;
+  font-size:3rem;
+}
+
+/* Glass Effect */
+.glass{
+  background:rgba(255,255,255,0.15);
+  backdrop-filter:blur(12px);
+  border-radius:20px;
+  padding:25px;
+  box-shadow:0 8px 30px rgba(0,0,0,0.3);
+}
+
+/* Hero */
+.hero{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  gap:20px;
+}
+
+/* Typing */
+.typing{
+  font-size:1.2rem;
+  border-right:2px solid white;
+  white-space:nowrap;
+  overflow:hidden;
+  width:0;
+  animation:typing 6s steps(40,end) infinite alternate;
+}
+
+@keyframes typing{
+  from{width:0}
+  to{width:100%}
+}
+
+/* Gallery Slider */
+.slider{
+  display:flex;
+  overflow-x:auto;
+  gap:16px;
+  padding:20px;
+  scroll-snap-type:x mandatory;
+}
+
+.slider::-webkit-scrollbar{
+  display:none;
+}
+
+.slider img{
+  width:260px;
+  height:360px;
+  object-fit:cover;
+  border-radius:20px;
+  transition:0.4s;
+  scroll-snap-align:center;
+}
+
+.slider img:hover{
+  transform:scale(1.08);
+}
+
+/* Love Letter */
+.letter{
+  max-width:800px;
+  margin:auto;
+  line-height:1.8;
+  font-size:1.1rem;
+}
+
+/* Reasons */
+.reasons{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+  margin-top:30px;
+}
+
+.card{
+  padding:20px;
+  border-radius:20px;
+  background:rgba(255,0,100,0.25);
+  backdrop-filter:blur(10px);
+}
+
+/* Button */
+.btn{
+  padding:15px 30px;
+  border:none;
+  border-radius:30px;
+  background:linear-gradient(45deg,pink,red);
+  color:white;
+  font-size:1rem;
+  cursor:pointer;
+}
+
+/* Popup */
+.popup{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.7);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  visibility:hidden;
+  opacity:0;
+  transition:0.4s;
+}
+
+.popup.show{
+  visibility:visible;
+  opacity:1;
+}
+
+.popup-content{
+  padding:40px;
+  border-radius:20px;
+  background:white;
+  color:#e6005c;
+  text-align:center;
+}
+
+/* Countdown */
+.countdown{
+  font-size:1.5rem;
+  margin-top:20px;
+}
+
+/* Floating Hearts */
+.heart{
+  position:fixed;
+  width:14px;
+  height:14px;
+  background:red;
+  transform:rotate(45deg);
+  opacity:0.7;
+  animation:float 8s linear infinite;
+}
+
+.heart::before,
+.heart::after{
+  content:"";
+  position:absolute;
+  width:14px;
+  height:14px;
+  background:red;
+  border-radius:50%;
+}
+
+.heart::before{top:-7px;left:0;}
+.heart::after{left:-7px;top:0;}
+
+@keyframes float{
+  0%{transform:translateY(100vh) rotate(45deg);opacity:0.7}
+  100%{transform:translateY(-10vh) rotate(45deg);opacity:0}
+}
+
+/* Mobile */
+@media(max-width:768px){
+  h1{font-size:2.2rem}
+  .typing{font-size:1rem}
+}
+</style>
+</head>
+
+<body>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="glass">
+    <h1>Happy Rose Day My Love 🌹</h1>
+    <p>Every rose reminds me of your beauty</p>
+    <div class="typing">
+      You are my today, my tomorrow, and my forever ❤️
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section>
+  <h1>Our Beautiful Memories 📸</h1>
+
+  <div class="slider glass">
+    <img src="khushi.jpeg">
+    <img src="us1.jpeg">
+    <img src="snow.jpeg">
+    <img src="mount.jpeg">
+    <img src="snoow2.jpeg">
+    <img src="rishikesh.jpeg">
+    <img src="us2.jpeg">
+  </div>
+</section>
+
+<!-- Love Letter -->
+<section>
+  <div class="glass letter">
+    <h1>My Love Letter 💌</h1>
+
+    <p>
+      My love, 🌹 <br><br>
+
+      From the day you came into my life, everything started feeling magical.
+      Your smile is my peace, your voice is my favorite melody. <br><br>
+
+      "Tu meri zindagi ki sabse khoobsurat wajah haiii." <br><br>
+
+      I promise to stand by you, love you, and cherish you forever.
+      Every heartbeat of mine whispers your name. <br><br>
+
+      Happy Rose Day, my forever love Gaddhaa ❤️
+    </p>
+  </div>
+</section>
+
+<!-- Reasons -->
+<section>
+  <h1>Reasons I Love You ❤️</h1>
+
+  <div class="reasons">
+    <div class="card">Your Cute Smile</div>
+    <div class="card">Your Caring Heart</div>
+    <div class="card">You Understand Me</div>
+    <div class="card">Your Beautiful Eyes</div>
+    <div class="card">You Support Me</div>
+    <div class="card">Your Voice</div>
+    <div class="card">You Make Me Happy</div>
+    <div class="card">Your Kind Nature</div>
+    <div class="card">You’re My Peace</div>
+  </div>
+</section>
+
+<!-- Countdown -->
+<section>
+  <h1>Countdown to Valentine’s Day ⏳</h1>
+  <div class="countdown" id="countdown"></div>
+</section>
+
+<!-- Surprise -->
+<section>
+  <button class="btn" onclick="showPopup()">
+    Click for Surprise 💝
+  </button>
+</section>
+
+<!-- Popup -->
+<div class="popup" id="popup">
+  <div class="popup-content">
+    <h2>I Love You Forever ❤️</h2>
+    <p>You are my rose, today and always 🌹</p>
+    <p>Mera Bachaaaa I loveee youuuu So Muchhhhh </p>
+    <button class="btn" onclick="hidePopup()">Close</button>
+  </div>
+</div>
+
+<!-- JavaScript -->
+<script>
+
+/* ===== Countdown ===== */
+
+const target = new Date("Feb 14, 2026 00:00:00").getTime();
+
+function updateCountdown(){
+  const now = new Date().getTime();
+  const diff = target - now;
+
+  if(diff <= 0){
+    document.getElementById("countdown").innerHTML =
+      "Happy Valentine’s Day My Love ❤️";
+    return;
+  }
+
+  const days = Math.floor(diff/(1000*60*60*24));
+  const hours = Math.floor((diff%(1000*60*60*24))/(1000*60*60));
+  const minutes = Math.floor((diff%(1000*60*60))/(1000*60));
+  const seconds = Math.floor((diff%(1000*60))/1000);
+
+  document.getElementById("countdown").innerHTML =
+    `${days} Days ${hours} Hrs ${minutes} Min ${seconds} Sec`;
+}
+
+setInterval(updateCountdown,1000);
+updateCountdown();
+
+
+/* ===== Popup ===== */
+
+function showPopup(){
+  document.getElementById("popup").classList.add("show");
+}
+
+function hidePopup(){
+  document.getElementById("popup").classList.remove("show");
+}
+
+
+/* ===== Floating Hearts ===== */
+
+setInterval(()=>{
+  const heart=document.createElement('div');
+  heart.className='heart';
+  heart.style.left=Math.random()*100+'vw';
+  heart.style.animationDuration=(Math.random()*4+6)+'s';
+
+  document.body.appendChild(heart);
+
+  setTimeout(()=>heart.remove(),9000);
+},1200);
+
+</script>
+
+</body>
+</html>
